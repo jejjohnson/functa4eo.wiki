@@ -1,6 +1,8 @@
 
 
-## SIREN
+## Architectures
+
+* SIREN
 
 ## Positional Encoder
 
